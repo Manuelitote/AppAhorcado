@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorFondo"
+    tools:context=".JuegoActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EL AHORCADO"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Contador de errores -->
+        <TextView
+            android:id="@+id/tvErrores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Errores: 0 / 6"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorError"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Área gráfica del ahorcado (imágenes proporcionadas) -->
+        <ImageView
+            android:id="@+id/ivAhorcado"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:scaleType="fitCenter"
+            android:background="@android:color/white"
+            android:padding="8dp"
+            android:contentDescription="Dibujo del ahorcado"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Palabra oculta con guiones bajos -->
+        <TextView
+            android:id="@+id/tvPalabraOculta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="_ _ _ _ _"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorTexto"
+            android:gravity="center"
+            android:letterSpacing="0.1"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Letras ya usadas -->
+        <TextView
+            android:id="@+id/tvLetrasUsadas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Letras usadas: "
+            android:textSize="14sp"
+            android:textColor="@color/colorTextoSecundario"
+            android:gravity="center"
+            android:padding="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Etiqueta del teclado -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona una letra:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorTexto"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Grid con botones del alfabeto A-Z (se crean dinámicamente en Kotlin) -->
+        <GridLayout
+            android:id="@+id/gridLetras"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="7"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

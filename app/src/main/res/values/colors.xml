@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorFondo">#F5F5F5</color>
+    <color name="colorTexto">#212121</color>
+    <color name="colorTextoSecundario">#757575</color>
+    <color name="colorError">#D32F2F</color>
+    <color name="colorAcierto">#388E3C</color>
+
+    <!-- Colores predeterminados que Android Studio crea -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

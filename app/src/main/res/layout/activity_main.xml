@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorFondo"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎮 EL AHORCADO"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¡Pon a prueba a tu oponente!"
+            android:textSize="16sp"
+            android:textColor="@color/colorTextoSecundario"
+            android:layout_marginBottom="48dp"/>
+
+        <!-- Etiqueta del campo -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingresa una palabra secreta:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorTexto"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Campo tipo contraseña para ocultar la palabra -->
+        <EditText
+            android:id="@+id/etPalabraSecreta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe la palabra..."
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Mensaje informativo -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• No debe estar vacía\n• Solo puede contener letras"
+            android:textSize="14sp"
+            android:textColor="@color/colorTextoSecundario"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- TextView para mostrar errores de validación -->
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorError"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Botón iniciar juego -->
+        <Button
+            android:id="@+id/btnIniciar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INICIAR JUEGO"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/colorPrimary"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
